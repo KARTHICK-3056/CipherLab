@@ -34,17 +34,6 @@ CipherLab implements several fundamental computer science search strategies adap
 | **A\*** | Informed | Guided: Combines known cost + heuristic for the most efficient search. |
 | **Greedy** | Informed | Heuristic-only: Fastest approximation, skipping exhaustive exploration. |
 
-## 🛠️ Tech Stack
-
-- **Framework**: [React 18](https://reactjs.org/) + [Vite](https://vitejs.dev/)
-- **Language**: [TypeScript](https://www.typescriptlang.org/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **Components**: [Radix UI](https://www.radix-ui.com/) (Shadcn/ui)
-- **Animations**: [Framer Motion](https://www.framer.com/motion/)
-- **Charts**: [Recharts](https://recharts.org/)
-- **Icons**: [Lucide React](https://lucide.dev/)
-- **Testing**: [Vitest](https://vitest.dev/)
-
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -55,7 +44,7 @@ CipherLab implements several fundamental computer science search strategies adap
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/CipherLab.git
+   git clone https://github.com/karthick-3056/CipherLab.git
    cd CipherLab
    ```
 
